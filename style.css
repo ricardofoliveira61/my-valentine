@@ -1,0 +1,82 @@
+body {
+  background-color: #FFD37A;
+  /* soft warm yellow */
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-size: 30px;
+  margin: 40px 0;
+  color: #7C2D12;
+}
+
+.container {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  width: min(720px, 92vw);
+  height: 500px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 25px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.15);
+  transition: height 0.5s ease;
+}
+
+.buttons-div {
+  margin-top: 40px;
+  display: flex;
+  width: 90%;
+  height: 100px;
+  justify-content: space-around;
+}
+
+.buttons {
+  height: 50px;
+  width: 110px;
+  font-size: 18px;
+  font-weight: 800;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+  transition: all 0.2s ease;
+}
+
+#yes {
+  background-color: #F97316;
+  color: #fff;
+}
+
+.tenor-gif-embed {
+  display: none;
+}
+
+.tenor-gif-embed.show {
+  display: block;
+  height: 300px;
+  width: 300px;
+}
+
+#yes:hover {
+  background-color: #EA580C;
+  transform: translateY(-2px);
+}
+
+#no {
+  background-color: #E5E7EB;
+  color: #111827;
+  transition: all 0.20s ease;
+}
+
+#no:hover {
+  background-color: #D1D5DB;
+}
+
+.heart-img {
+  width: 150px;
+  height: 150px;
+}
